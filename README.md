@@ -14,7 +14,7 @@
 
 ### This is your daily fortune cookie quote: 
 
-> 🥠 A cynic is only a frustrated optimist.
+> 🥠 Someone will invite you to a Karaoke party.
 
 ### Where you can find me
 

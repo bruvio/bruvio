@@ -14,7 +14,7 @@
 
 ### This is your daily fortune cookie quote: 
 
-> 🥠 Someone will invite you to a Karaoke party.
+> 🥠 Never forget a friend. Especially if he owes you.
 
 ### Where you can find me
 

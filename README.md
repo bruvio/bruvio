@@ -14,7 +14,7 @@
 
 ### This is your daily fortune cookie quote: 
 
-> 🥠 Help! I am being held prisoner in a fortune cookie factory.
+> 🥠 Hard work pays off in the future. Laziness pays off now.
 
 ### Where you can find me
 
